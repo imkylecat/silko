@@ -84,11 +84,11 @@ Maintainer: level3tjg
 Installed-Size: 96
 Depends: mobilesubstrate (>= 0.9.5000)
 Filename: debs/com.level3tjg.redditfilter_1.1.8_iphoneos-arm.deb
-Size: 17466
-MD5sum: e3367685897de825a552473851a3be9f
-SHA1: 0ea9dc7a57bcfa47aa3d47423e1bea058d0c89ac
-SHA256: 1a08216fc26cd4f88d9d92e999604b527060772b6622fb1629076135ed4f048d
-SHA512: 5d5715e87145cf9fd6af585f129390e55018b49a44ac0669e7394fa85be5186bc2aabb89308c8fa6f9555a3cc9f870e2d7682b7cade2c37a229531ba662b9db3
+Size: 17408
+MD5sum: 8050bdda7b40ab46b39cecdb88c18c25
+SHA1: d2b85a1987146b6077304d87cf6dd7895dff5d0d
+SHA256: 017faf060714b173f2d950eff30b0527a52d94613645e2767fda9e8065e9af2f
+SHA512: a536c09518957e52d3a7ee690c0be9be4a1d1ed150c42d5311032f1f56b001227fbace681dd66fe2e2c25cce633021503b7e7b5c070751c0e1ef4edb6525621e
 Section: Tweaks
 Homepage: https://github.com/level3tjg/RedditFilter
 Description: Filter out unwanted content from your Reddit feed
@@ -260,11 +260,11 @@ Maintainer: level3tjg
 Installed-Size: 96
 Depends: mobilesubstrate (>= 0.9.5000)
 Filename: debs/com.level3tjg.redditfilter_1.1.8_iphoneos-arm64.deb
-Size: 17500
-MD5sum: aa343c41f996febf8ab6973acbe6953e
-SHA1: 17041a933e3b8d39de6ac22805ef05783a4fa547
-SHA256: ee39a90f38905e733d83302c82f6f49418e39b26455c51d9a2fce09814db4d79
-SHA512: 0f5a9b532b1c484b5b50da389edad1ae752b3746a970764b3961909b9086a3cba992c40c00649fc5bc04fac2f000ccad1076c1fc4c18771b67e5e6250595ffd1
+Size: 17482
+MD5sum: 65ac9918e5e5b3bb22d2c0258e07c96d
+SHA1: 4a6acb909508ddcd055a4a2477e6e24c3f7e2cb7
+SHA256: a268359f3e76a65e935634f89e79316f9fcc16586bd524d2a5040f8b1ea88f1d
+SHA512: 9743bd49d6b1bf731a28e159de47fb007815170235347e641b0bf714c35216923ecd4c162ce1f6640bdfdf1be804240c77a0f3fe0ca7597b6ba2a2badf2a86c7
 Section: Tweaks
 Homepage: https://github.com/level3tjg/RedditFilter
 Description: Filter out unwanted content from your Reddit feed
