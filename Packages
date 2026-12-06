@@ -124,11 +124,11 @@ Maintainer: SoCuul
 Installed-Size: 336
 Depends: mobilesubstrate
 Filename: debs/com.socuul.scinsta_1.1.1_iphoneos-arm.deb
-Size: 79212
-MD5sum: 6d9760d85e67d898e41fcdbe7499d228
-SHA1: 9fb924e918b1c0412e8707d7e207789525e2d3b1
-SHA256: bc5ab865c30154c62f07008a5c8886952592d6ae94ae966309733fc31c79a617
-SHA512: 9d62ce3e255f6627fcc02bb6da75a8b5646858a104d00f4e760418bdd8728a58bf907df94589b56b6cd49f70a56d81ff21d3bfdacad5ae605cb22f05680017ff
+Size: 79024
+MD5sum: cc771c653d0545bf88d44d1951816750
+SHA1: 34f4d46585cbe963b6280084a515474f6a977dca
+SHA256: d0a6f334105c09964b27d9d7bc23caa2b185fcf88f79f96b988d99ad75778e35
+SHA512: 2dc37f8188de37c25dfdd8d07099fb3f5f7614ad78cffaee8dc48593b460f7dcbab13e4625416078799c7bd5e09eace966456d2b697ba4818698817788930589
 Section: Tweaks
 Homepage: https://github.com/SoCuul/SCInsta
 Description: A feature-rich tweak for Instagram on iOS!
@@ -300,11 +300,11 @@ Maintainer: SoCuul
 Installed-Size: 336
 Depends: mobilesubstrate
 Filename: debs/com.socuul.scinsta_1.1.1_iphoneos-arm64.deb
-Size: 79232
-MD5sum: 0fc5bdc126ea784dce5a6041e1a8e650
-SHA1: af60da74f1571a24b50032b8fd1db957f5aa95e3
-SHA256: e776ff3ddea2ad75ebcdd7caf52be560c61bcda8d49cef2c9d43ef6351cf946f
-SHA512: bb049e7f7214059a59d929b37def148d330ab3c3c77d3ba317e5d8677eeb0891fb33812754d00b2d318c24e772d28ca9ef458ac7032ebbbd77bbc0de1b325754
+Size: 79372
+MD5sum: e99f3e986455538a7a3d6d69f7de38bf
+SHA1: 9675f9872befb6227a7d4a5cf20a17d1c9fb5ca5
+SHA256: 4e26e9682d549cf786cf4c8e4f54d4109894cefde2a2ebdd825237be9cd3c027
+SHA512: 6e4ab569c4d454c20228b58b4b38e54929392e9360899843c68efac21dd265b8c9cddb1464b1078ef1477ef4489fad72d676eb064eea87563eb8eb6c0e96e362
 Section: Tweaks
 Homepage: https://github.com/SoCuul/SCInsta
 Description: A feature-rich tweak for Instagram on iOS!
