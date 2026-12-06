@@ -65,11 +65,11 @@ Installed-Size: 152
 Depends: mobilesubstrate (>= 0.9.5000)
 Conflicts: app.enmity, mod.vendetta, app.unbound
 Filename: debs/com.cloudysnow.btloader_1.0.2_iphoneos-arm.deb
-Size: 29350
-MD5sum: e26fb1a5c8a5925919e53a8874f12b1d
-SHA1: c78a7d8fffa5305c07c145eee5de260eef3e3edf
-SHA256: 0e4e7c3975e6a8551d053f3ac6a3242415cd1e3eca42964124c12844b3fc024b
-SHA512: 4b8bf37dde593b058a89fdae93b5cf0913e054d483339d06be28c3c5fb586721731fe6bc2292f41e1466f4680a0b82420fee894ab7fb607fb9f60dbe1d5d03e6
+Size: 29360
+MD5sum: 6c7ee190243da1ed946cc091b682823a
+SHA1: b8b9dbf83600beade25fd262c42747638929846e
+SHA256: 052fb1d885a6ddd4f8a4da951775bf5c0bdffb5e585dc7d7878f6fa98533d5ce
+SHA512: 16864da46848d48908df686dac9b381b202742c19419c2e51af3bf07046df42a51f4e732088693f75934b3d2a77c9d10cec06556e9e95e2ceb36bd00749666de
 Section: Tweaks
 Homepage: https://github.com/CloudySn0w/BTLoader
 Description: A client modification for Discord's mobile app.
@@ -241,11 +241,11 @@ Installed-Size: 152
 Depends: mobilesubstrate (>= 0.9.5000)
 Conflicts: app.enmity, mod.vendetta, app.unbound
 Filename: debs/com.cloudysnow.btloader_1.0.2_iphoneos-arm64.deb
-Size: 29410
-MD5sum: caef16f46445a36b1d50e2aec373f956
-SHA1: 9606a96027354a9261f1091614ab56809e934b3a
-SHA256: 78de5dd9c87640182cbc3d49f82f9749bbb2ac422c563102ed10d7e7041b83d7
-SHA512: 9da253eba3c3bd375806559b304570dab7327960096a3c094c79b48de3afaea254d8285bb2c683f4ee8d6ba17f1c85d491deda7d0ae65c4a381f78104e9b1119
+Size: 29416
+MD5sum: 31c7fde0415db79ddd21cd70b9b9f6b9
+SHA1: 3cd47235a81f0278185d12d02c64b954a3a85cca
+SHA256: 66886e3dc0ef6a36c9f026c03c154f5f373516cb9d9370bc13f96de047e22a1b
+SHA512: 904859276c928d15d2d3cc88fe1d76e46a82b78a603926a15a350e702f0b4dda38200cb92d716bcf538f570cfeb769092717b8428d06a440f7eef60e77c806f1
 Section: Tweaks
 Homepage: https://github.com/CloudySn0w/BTLoader
 Description: A client modification for Discord's mobile app.
