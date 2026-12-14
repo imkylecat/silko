@@ -45,11 +45,11 @@ Installed-Size: 19600
 Depends: mobilesubstrate, ws.hbang.common
 Conflicts: com.den.twigalaxy, xyz.cypwn.twigalaxy, xyz.cypwn.bhtwitter, com.netskao.twitternoads, xyz.cypwn.bringbacktwitter
 Filename: debs/com.bandarhl.bhtwitter_5.2_iphoneos-arm.deb
-Size: 7151850
-MD5sum: 74c586101efc4818d5f85071b7a969e9
-SHA1: c62f94495882ff5ccf9c29a87877ccbd8508cacc
-SHA256: e38f56d5b2703132ff0e85d5e9d10c3e91ff6dfaa30a0a737fec1fa82427fa96
-SHA512: 01b136f5d470e0867fad98ecfc03d3cdc7933cb177e928dcb686697fecef491a22b2813de69536a5aa08eef08dba3073d89bac20fd44b29a3f566ce53f973589
+Size: 7155522
+MD5sum: 5b105a2b19a3f1adbf8571511eb4918c
+SHA1: af23833040bcd4d3ebe405d24aa2e6b140ffe8e8
+SHA256: 0af033c725441f25ef2dcf9c0e49840b70add1834c80a0951a1c657a429d7db9
+SHA512: bfe0181bf0ea462225b5e3052a8f920b7360dd8eb909fc64648e4f4f53853d83f2d1e56916cb84e88ef35c854574113f96b95aca4bfc9ef61c796c7ac94d188b
 Section: Tweaks
 Homepage: https://github.com/NeoFreeBird/tweak
 Description: Awesome tweak for Twitter
@@ -221,11 +221,11 @@ Installed-Size: 19600
 Depends: mobilesubstrate, ws.hbang.common
 Conflicts: com.den.twigalaxy, xyz.cypwn.twigalaxy, xyz.cypwn.bhtwitter, com.netskao.twitternoads, xyz.cypwn.bringbacktwitter
 Filename: debs/com.bandarhl.bhtwitter_5.2_iphoneos-arm64.deb
-Size: 7153080
-MD5sum: 993a2ba6276354414d74d5676e6cca20
-SHA1: f20c38919ea32ffa1dc04e8fb16e09fcf204011b
-SHA256: e191192c40475a501da24d784d1b4f11c21c62f82f922ba42be5da54fc3b3fa5
-SHA512: b5d8618916228550c99ce7d769e123fd1618b328916801287483c812d79566bf9a9ba2fb910134c1b86473e286b3a0dd7ae677427a7ffd12b869e67f36609b69
+Size: 7159922
+MD5sum: eb892225df685333c8e4b319bbb1aa9f
+SHA1: 057e6bfe8e038989792e1c54357f48d161a89194
+SHA256: 5172af63c7bd7f7bcd90ea79553fd71af8c65770b5127e0861b2f7ef945a3e2f
+SHA512: 9032abc5194971371dce0dcb77c08731b684eb42c832be982994cb9876d4329e33d8b58a5a643b9cc2d29bdbedc5061d8af5982b2944a3352fa35d981859b622
 Section: Tweaks
 Homepage: https://github.com/NeoFreeBird/tweak
 Description: Awesome tweak for Twitter
