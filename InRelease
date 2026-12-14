@@ -9,7 +9,7 @@ Codename: ios
 Architectures: iphoneos-arm iphoneos-arm64
 Components: main
 Description: Personal repo with tweaks
-Date: Mon, 14 Dec 2026 03:23:52 +0000
+Date: Mon, 14 Dec 2026 03:25:19 +0000
 Signed-By: 32387DCC29622B87EFFA6414A26B0CA942C7386D
 MD5Sum:
  43de7249e2108a05b3ff80b65e718eed 13709 Packages
@@ -31,8 +31,8 @@ SHA512:
  7ded9500733f5620abcc1994845f1fb9e56b28d5855797ed96489b4d079aa470414aa4daf92ca5027e55c50bea1ab89a9a7ffad7427b354e1a28c7e0b994a1f0 4724 Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQyOH3MKWIrh+/6ZBSiawypQsc4bQUCax9hSAAKCRCiawypQsc4
-bSPPAQDucPPCAd8iEO3ZlBRhfcgvsIGwbXwHxC4WXVEV2WL5sAD/cd2z4+6ZkvAm
-BdSCTjRvkgA20L55QpCn4Jc7zHf1AQU=
-=sJIl
+iHUEARYKAB0WIQQyOH3MKWIrh+/6ZBSiawypQsc4bQUCax9hnwAKCRCiawypQsc4
+bT/MAP94wV60PrARCoc8/bIGhPXNEPZecusY1D0ziMBuP80PogD+Luqo7v4Q9LNc
+ZnQBVHjhzfcG/nIy7P9S7UaGFm3+Hw8=
+=USTH
 -----END PGP SIGNATURE-----
