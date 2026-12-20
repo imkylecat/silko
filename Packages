@@ -104,11 +104,11 @@ Maintainer: level3tjg
 Installed-Size: 108
 Depends: mobilesubstrate
 Filename: debs/com.level3tjg.twitchadblock_0.1.5_iphoneos-arm.deb
-Size: 19398
-MD5sum: c69a7434201caec651db184b3832ecef
-SHA1: 8724f6ef64de560d45df2a0c35772010b50b971d
-SHA256: fbb8c3e0ed55b34dd95d900a95fd56c6719d68f78607c848d6ef085909005b8f
-SHA512: 6d2ec6106502944327f3d85fe3920edf5499726cbf1e72fb5de413499a46e0e220b077c96fee8a9756aa555a1f118116299539b6f5f1701ee9d85992a0d6d3bb
+Size: 19402
+MD5sum: 2bc36365b376ac111a9bc6b336c6dd66
+SHA1: de3f24876c349e5741ada4551df7682c686caa88
+SHA256: 25ebb58aa3ca31aa554d502a7cbd6d0eeb4b020c39bd418b4dceb409929ddc63
+SHA512: bff6da167255f44f581bf771f8118674aca9309c66f90602f8bb31ef3fdd96e4dfe3c3237aafce76c8b85f7903680577d661c96755ab23ea61a5c1a80664d5ca
 Section: Tweaks
 Homepage: https://github.com/level3tjg/TwitchAdBlock
 Description: Block Twitch video ads
@@ -281,10 +281,10 @@ Installed-Size: 108
 Depends: mobilesubstrate
 Filename: debs/com.level3tjg.twitchadblock_0.1.5_iphoneos-arm64.deb
 Size: 19380
-MD5sum: dad89fc3aaa7c3ef0f16fdd1f210cafd
-SHA1: 2c2c85e9426543f94b7c84b710ed4d947c610d21
-SHA256: c4e6b766d38b04316a7ff29bc8b3f1ab11262854131c7384e6617987a8e14c29
-SHA512: 283787ce917080b555ece7768c3ff5c9eb700f2d1e7fac9a8f2f921d9514caab07944fcc287760468212b1766b63fa3114fe66624b32f649b375d229ce2183c8
+MD5sum: 89225a4a5fa5976682340d50bb253f7d
+SHA1: 3585fa81be5d5508df3bacddb977640a83f6c51d
+SHA256: c2ef9386125bb61c03b6f2b9810d13bc1fe149d4fe17dbb5b579c0213ca04d21
+SHA512: 29c5a7aa28e74cdec92a8fc77449c4c05b49c6725a2f7d00ec40ef5ed16578feb89607753f26d89a3dcb37d6632fdcef6fd55e9e0b6ee1eae7121efa885b8954
 Section: Tweaks
 Homepage: https://github.com/level3tjg/TwitchAdBlock
 Description: Block Twitch video ads
