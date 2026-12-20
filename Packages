@@ -6,11 +6,11 @@ Installed-Size: 168
 Depends: mobilesubstrate (>= 0.9.5000)
 Conflicts: app.enmity, mod.vendetta, app.unbound, com.cloudysnow.btloader, app.pyoncord
 Filename: debs/cocobo1.kettu.tweak_2.0.0_iphoneos-arm.deb
-Size: 31486
-MD5sum: b9a003b03e387f167b36d55a23106e99
-SHA1: 3dd453ff680f12d691169c332289c8470ccaab04
-SHA256: 8d2454ea9401aade4915bbb0f88eaaf1712321bc40bec07e055ba812f679e374
-SHA512: 87c4b03778bf3ea381012ae1a69a01b911cdddf639440e5a2a03f39a8fcfd2636e3706fc4177ffa6cf633e775afb0db9b8e0d3e538cceda217547a09d176e627
+Size: 31450
+MD5sum: 636cbf3041fd4f9f5442909fcbd19d2d
+SHA1: a0481ed4ea21a892d6687062441efd11d3f15e1d
+SHA256: f4647242e49bcebe2f9423e7611079a4412e87a5fd23b3079f5b5d2255fb8bc1
+SHA512: 1d8801efabcff68c87b157335d13fd889becd926278ea12331387e31e8fe192755084d274575db1b69fe036e088f947aa0cf7c6a62a82f7abd5e7e9ec9417ad2
 Section: Tweaks
 Homepage: https://github.com/C0C0B01/KettuTweak
 Description: A tweak to inject Kettu into Discord
@@ -182,11 +182,11 @@ Installed-Size: 168
 Depends: mobilesubstrate (>= 0.9.5000)
 Conflicts: app.enmity, mod.vendetta, app.unbound, com.cloudysnow.btloader, app.pyoncord
 Filename: debs/cocobo1.kettu.tweak_2.0.0_iphoneos-arm64.deb
-Size: 31536
-MD5sum: c0f3f7299e00e0fbc62ce3a2a45477a2
-SHA1: 2b329b60db17e47f291de708f20ae95d9aec6283
-SHA256: 92ca3d28acc79c98b60edff4dfc56d39edf3fbb4a4d4eccd035227cb015073a1
-SHA512: 28456c52d76956f13c2aa4ea8c1fe92e904953a41cf925510425521a683c99ee8fd8d161c57b05d7770f81e8c45cd43e2293dd617c47228de9fc7735dd6568b5
+Size: 31564
+MD5sum: f6d8b73be64ac54e84ae9b8d3fbcba11
+SHA1: f5bf1f7351642c0c18837ae5de4b5cda29f10a36
+SHA256: 608421e12c4c7787a63ea44950cbf888c5b1e58bed56c08d0efa446355da3671
+SHA512: 0cc483198ac46027db86a79c49e91babbbac1ac90e74b69e5eeb528cb8419fb85688950db72157e3bbaa9854bab385449e213ee5686fc0866bb22cfcffdf6478
 Section: Tweaks
 Homepage: https://github.com/C0C0B01/KettuTweak
 Description: A tweak to inject Kettu into Discord
