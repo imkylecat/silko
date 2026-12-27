@@ -45,11 +45,11 @@ Installed-Size: 19600
 Depends: mobilesubstrate, ws.hbang.common
 Conflicts: com.den.twigalaxy, xyz.cypwn.twigalaxy, xyz.cypwn.bhtwitter, com.netskao.twitternoads, xyz.cypwn.bringbacktwitter
 Filename: debs/com.bandarhl.bhtwitter_5.2_iphoneos-arm.deb
-Size: 7160246
-MD5sum: 216a9c8f95aaec779c5ea0cf18e53c7b
-SHA1: 639e49c336ebea250b3342ff4a34e6349d92f4ca
-SHA256: a3b0b664824ae24d4c2a8027ea40aa7a370b70e739635def8e1d00e5e10b76a9
-SHA512: c4a976e6292d0ce5a98efb6b1faf3bb9461e87bfdd13080025dc57adb905a0992981778cbc0edd7581fadaab2ee8f1830fb75f2f5728c3aa7cf11c4a46535732
+Size: 7160540
+MD5sum: e5c6e825778282d6d3e5102d891a1306
+SHA1: e7bd6907e17e63bcae8ec4ecc3f78c7e59845c56
+SHA256: 3ea67fe68b93cc796a4e9e732cbe4d14d64a088e3cc619786a74cb95307fabf9
+SHA512: cc783894ef10cbb3557806117bceb3e76c105276b6469e681d519bc9580d09032410eb9fffdc5cc519ba488bf602428f92f8afa5eea902b1196367eb4ed168de
 Section: Tweaks
 Homepage: https://github.com/NeoFreeBird/tweak
 Description: Awesome tweak for Twitter
@@ -84,11 +84,11 @@ Maintainer: level3tjg
 Installed-Size: 96
 Depends: mobilesubstrate (>= 0.9.5000)
 Filename: debs/com.level3tjg.redditfilter_1.1.8_iphoneos-arm.deb
-Size: 17424
-MD5sum: ad4a0fe2f01e2041c1c58b18b2e442e9
-SHA1: 3f2b829bcc832ca38affd39f1088740be0f288f4
-SHA256: dc1d126f48b33a534dd7fce3a10abef8679a22867a0a7eb30726297dbc92ce08
-SHA512: 79283315418a608772cea8617c8fba9253d9bde5b3f2f18a2dce9d970b1fb587e962e750a94b99db62eaed568f03ceefe8e6df7991ad9821f4488dde222384b2
+Size: 17386
+MD5sum: 7e56a4afd2af95031da83907e04fa20f
+SHA1: b2d9da8678e1ca0aa3e5caafd619c0b8497a452c
+SHA256: a862511ce11f3463567a6c3abce35478d308bb0865dd4920a422044573b896aa
+SHA512: a61501c3adbf4dab93d14f7f5006816d4800bf5a09bdafa0b0ce3cb43a138cb763b48f24d1a6e861d9bf1013c4860df344733d3bf7b295adbeb1cea590f0e40c
 Section: Tweaks
 Homepage: https://github.com/level3tjg/RedditFilter
 Description: Filter out unwanted content from your Reddit feed
@@ -104,11 +104,11 @@ Maintainer: level3tjg
 Installed-Size: 108
 Depends: mobilesubstrate
 Filename: debs/com.level3tjg.twitchadblock_0.1.5_iphoneos-arm.deb
-Size: 19402
-MD5sum: 2bc36365b376ac111a9bc6b336c6dd66
-SHA1: de3f24876c349e5741ada4551df7682c686caa88
-SHA256: 25ebb58aa3ca31aa554d502a7cbd6d0eeb4b020c39bd418b4dceb409929ddc63
-SHA512: bff6da167255f44f581bf771f8118674aca9309c66f90602f8bb31ef3fdd96e4dfe3c3237aafce76c8b85f7903680577d661c96755ab23ea61a5c1a80664d5ca
+Size: 19380
+MD5sum: ade3fd810294ebedd8359792775766d7
+SHA1: 92d34a12ec66110a674f00fb99076fc8e147b56c
+SHA256: e51c243ec0575c2db7a424a597ccb9aa35d5db1ab4c59b4721c820f731600673
+SHA512: aa8a9487e5922a397cbd9801a9a9a86c6834aaadb22e63a4a63c2996aeaf6744a4132d51122f9d926e9c7eeb964135dddb7f3df319782d3d16371884daba26dc
 Section: Tweaks
 Homepage: https://github.com/level3tjg/TwitchAdBlock
 Description: Block Twitch video ads
@@ -124,11 +124,11 @@ Maintainer: SoCuul
 Installed-Size: 336
 Depends: mobilesubstrate
 Filename: debs/com.socuul.scinsta_1.1.1_iphoneos-arm.deb
-Size: 79160
-MD5sum: f3c3bbc0e472f558d29005bb88954e08
-SHA1: 5bd1740e82c76e367307ca933e3a73fffa814b63
-SHA256: 6f3dc9b7c61e9e4b8b9a0f9f224b48ecf68db490c36e930cb9f1caf5d9701df2
-SHA512: f3355d649ffe6e0a8f41567e643fc86a9272100b390eb7e7e8c6544d3ecf1ab98deb28f7cfbfa3791bedd480e5fa547ee1955cb97031216a55ac1e5aa74123c8
+Size: 79086
+MD5sum: 0a30be941e129e9bfe6f6fcd90109fd1
+SHA1: fcbf6ffde9492f944bda922cd54dd6e5eed68247
+SHA256: 5ac675150b384afae143767776af4701ff0e6d8b62ee6cbe456f9c506b952ea7
+SHA512: 6ca6c106cd0fdf875146408425f0e78f4fd7c47add82cd5d6fb27a33895cea84808ce9806a1ed633a783b89473a9b030a01139235067c55c43cf1ea6b43b3bc5
 Section: Tweaks
 Homepage: https://github.com/SoCuul/SCInsta
 Description: A feature-rich tweak for Instagram on iOS!
@@ -221,11 +221,11 @@ Installed-Size: 19600
 Depends: mobilesubstrate, ws.hbang.common
 Conflicts: com.den.twigalaxy, xyz.cypwn.twigalaxy, xyz.cypwn.bhtwitter, com.netskao.twitternoads, xyz.cypwn.bringbacktwitter
 Filename: debs/com.bandarhl.bhtwitter_5.2_iphoneos-arm64.deb
-Size: 7157584
-MD5sum: b955aef4c4122a1011e2b2ed536e5415
-SHA1: 059dfe49101528405d4c08741149db55c21ad61b
-SHA256: b975c23676467ff213952dafefa1a20e2f1e69b89216a9f706763f0e6441e5f9
-SHA512: b21be5998a3bd74946590728ec2e085cfbd0d245f1c862ba96f5a1d42d72de9ac8c9ed2f0c913fe4e255d103055cae8fdbad015a9516bcac7c5ca2982c6e392a
+Size: 7155226
+MD5sum: 93f2a69b4ef0bb43d75d73d52bbe4ab5
+SHA1: f8fe0555226bc2590d78a6712c1afecc11a440e4
+SHA256: 9b297766033322420cc8e6b1470cda821989ca1ee4f766123b4d7f0ca3288be6
+SHA512: 2cc8db2ef5e7d0e4b769a3412fe5af63195ee31351bb53cf1be586419489bcb81eabd6607bf22292b65f0fe4a8eb997f66639303ec6dc69fcc31b55818cb760f
 Section: Tweaks
 Homepage: https://github.com/NeoFreeBird/tweak
 Description: Awesome tweak for Twitter
@@ -260,11 +260,11 @@ Maintainer: level3tjg
 Installed-Size: 96
 Depends: mobilesubstrate (>= 0.9.5000)
 Filename: debs/com.level3tjg.redditfilter_1.1.8_iphoneos-arm64.deb
-Size: 17502
-MD5sum: 6a74ebadfa8651946ae7eaaa82494a10
-SHA1: 498bbbe9d7fa7c460d1459a4a7bbac8ac614aef6
-SHA256: 6603689712e23f59e4613c6ed91030c34f1f4b02f4437c503f6c5616e0e35dcb
-SHA512: f4f0381a0d05de1e487f72e38b498d84d587cc19549d0b20ddcecfe4bb65011f79ed1053866a27b6d6bc08703ae890a06419f09576fc4fb2965672c1510e6783
+Size: 17444
+MD5sum: 2488ca5fc377944843cd53f2dc731289
+SHA1: 64123c1eebbd13f73a8d7d8eeaf6cedefe85d1ec
+SHA256: 6f38459d3294a439a7422b6ede383b63001c8a521c98faf8b7e8c8981d0cfce3
+SHA512: 69b94de69368481f8ac208eace1cc8818a91b8417abb1d07eeac55a8604df966e4b6e8c1df500d6c897ee5be8fa25ececf345d8aef3ca9be6c541ff5e0f5364d
 Section: Tweaks
 Homepage: https://github.com/level3tjg/RedditFilter
 Description: Filter out unwanted content from your Reddit feed
@@ -280,11 +280,11 @@ Maintainer: level3tjg
 Installed-Size: 108
 Depends: mobilesubstrate
 Filename: debs/com.level3tjg.twitchadblock_0.1.5_iphoneos-arm64.deb
-Size: 19380
-MD5sum: 89225a4a5fa5976682340d50bb253f7d
-SHA1: 3585fa81be5d5508df3bacddb977640a83f6c51d
-SHA256: c2ef9386125bb61c03b6f2b9810d13bc1fe149d4fe17dbb5b579c0213ca04d21
-SHA512: 29c5a7aa28e74cdec92a8fc77449c4c05b49c6725a2f7d00ec40ef5ed16578feb89607753f26d89a3dcb37d6632fdcef6fd55e9e0b6ee1eae7121efa885b8954
+Size: 19382
+MD5sum: 452021bc979cf9aeb91bde04e887d76c
+SHA1: a0e91c1508417b2569ee2f2f784771c83e3cdf74
+SHA256: a19b085ab1b99930e04cb466aef5c5d98e7292c6979995ab92f5ad0e7116ca8a
+SHA512: c19a092bac5abf17752e891d7e172ae0cc60917244ec3df62d601d85136912b51d1ce723189600ab6e30f1ded55191b448bd682eba347b43805129a783bd416a
 Section: Tweaks
 Homepage: https://github.com/level3tjg/TwitchAdBlock
 Description: Block Twitch video ads
@@ -300,11 +300,11 @@ Maintainer: SoCuul
 Installed-Size: 336
 Depends: mobilesubstrate
 Filename: debs/com.socuul.scinsta_1.1.1_iphoneos-arm64.deb
-Size: 79150
-MD5sum: 9082ed62111011ac10106a6916b53ceb
-SHA1: 8cf96e5639bc062ee9bf4da92ea0f94b78e2d12f
-SHA256: 69f703221030ebdfcc1d1439c2d4eea23610993b0aa2e21d4e408f2c57d06ee1
-SHA512: 5372675238153989130199b7c3eb7acccc772e2efd58c6fa48f097aeb8e856345847e4a72ea39a768a8bc19a7cf73ca3ae65875e7d8174e2220b126ab4556b46
+Size: 79108
+MD5sum: 9f9589b523be20ee634d5ffa0d5257cd
+SHA1: 570185484cfee299437f26a3ff0555ba91f58f13
+SHA256: 4333fd13bd739703e707b8ddb3828cfdd0b28b455de61d8f1bcf00a968589703
+SHA512: e4ea76392c9b26c6f567af40433058e28e167af06f083273e3113f5f155152c39c5e4cf981e1fb07af706187812f805a6c0b359128b35fc17e4bd040ceedada7
 Section: Tweaks
 Homepage: https://github.com/SoCuul/SCInsta
 Description: A feature-rich tweak for Instagram on iOS!
